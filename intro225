@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fight Club</title>
+</head>
+
+<body>
+
+    <h1 style="color: blueviolet; text-align:center;">FIGHT CLUB</h1>
+    <h1 class="gojo" style="text-align:center;">PLOT</h1>
+
+    <p class="iq">
+        Fight Club is a 1999 American film directed by David Fincher and starring
+        <u>Brad Pitt, Edward Norton, and Helena Bonham Carter.</u>
+        It is based on the 1996 novel Fight Club by Chuck Palahniuk.
+        Norton plays the unnamed narrator, who is discontented with his white-collar job.
+        He forms a <b>"fight club"</b> with a soap salesman, Tyler Durden (Pitt),
+        and becomes embroiled with an impoverished but beguiling woman, Marla Singer
+        (Bonham Carter).
+    </p>
+
+    <img src="Baker-FightClub.jpg" alt="Fight Club" width="300">
+
+    <br><br>
+
+    <a href="https://en.wikipedia.org/wiki/Fight_Club" id="gg">Powers</a>
+
+    <br></br >
+
+    <table border="2" id="ab">
+        <tr>
+            <th>S.NO</th>
+            <th>Cast</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Edward Norton as the unnamed narrator
+            </td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Brad Pitt as Tyler Durden</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Helena Bonham Carter as Marla Singer</td>
+        </tr>
+    </table>
+
+    <ol class="Power">
+        <li>For academic interpretations of the film, see Interpretations of Fight Club.</li>
+        <li>No.1 Movie</li>
+    </ol>
+
+    <ul class="food">
+        <li>The unnamed Narrator works an office job as an automobile recall coordinator.</li>
+        <li>Palahniuk's novel was optioned by Fox 2000 Pictures producer Laura Ziskin</li>
+    </ul>
+
+    <div class="go">
+        <div style="background-color: chartreuse; display:inline-block; height:20px; width:100px;">c2</div>
+        <div style="background-color: crimson; display:inline-block; height:20px; width:100px;">dd</div>
+        <br>
+
+        <div style="background-color: cyan; display:inline-block; height:20px; width:100px;">ee</div>
+        <div style="background-color: darkslategray; display:inline-block; height:20px; width:100px;">ff</div>
+        <br>
+
+        <div style="background-color: firebrick; display:inline-block; height:20px; width:100px;">gg</div>
+    </div>
+
+    <div style="background-color: rgb(2, 47, 26); width:100px; height:50px; position:absolute; top:10px; left:20px;">aa</div>
+
+    <div style="background-color: rgb(132, 9, 9); width:80px; height:20px; position:absolute; top:120px; right:50px;">b1</div>
+
+</body>
+</html>
